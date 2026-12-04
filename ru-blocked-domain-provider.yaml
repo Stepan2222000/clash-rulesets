@@ -1,6 +1,6 @@
 # Auto-generated from runetfreedom/russia-blocked-geosite
 # Source: https://raw.githubusercontent.com/runetfreedom/russia-blocked-geosite/release/ru-blocked.txt
-# Source commit: unknown (72945 lines)
+# Source commit: b5e756a43c15 (72946 lines)
 # behavior: domain  format: yaml
 #   "+.example.com" matches example.com and all subdomains (mihomo trie semantics)
 #   "example.com"   exact match only (used for "full:" entries)
@@ -1800,6 +1800,7 @@ payload:
   - '+.63bitz.ru'
   - '+.63gruz.ru'
   - '+.63samara-kuhni.ru'
+  - '+.64.media.tumblr.com'
   - '+.641.buzz'
   - '+.643-4300.ru'
   - '+.64dshi.online'
